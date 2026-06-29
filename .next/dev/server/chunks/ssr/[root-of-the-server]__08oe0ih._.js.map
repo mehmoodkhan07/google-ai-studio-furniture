@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/sfdf/Desktop/novelle-home-couture/pages/index.tsx"],"sourcesContent":["import dynamic from 'next/dynamic';\nimport Head from 'next/head';\n\nconst App = dynamic(() => import('../src/App'), { ssr: false });\n\nexport default function Home() {\n  return (\n    <>\n      <Head>\n        <title>Novelle Couture | Bespoke 3D Seating Configurator</title>\n        <meta name=\"description\" content=\"Custom luxury seating configurator\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n      </Head>\n      <div className=\"w-full min-h-screen\">\n        <App />\n      </div>\n    </>\n  );\n}\n"],"names":["App","ssr","Home","name","content","className"],"mappings":";;;;;AAAA;AACA;;;;;AAEA,MAAMA,MAAM,IAAA,mIAAO,EAAC;;;;;;IAA8BC,KAAK;;AAExC,SAASC;IACtB,qBACE;;0BACE,qKAAC,gIAAI;;kCACH,qKAAC;kCAAM;;;;;;kCACP,qKAAC;wBAAKC,MAAK;wBAAcC,SAAQ;;;;;;kCACjC,qKAAC;wBAAKD,MAAK;wBAAWC,SAAQ;;;;;;;;;;;;0BAEhC,qKAAC;gBAAIC,WAAU;0BACb,cAAA,qKAACL;;;;;;;;;;;;AAIT"}}]
+}

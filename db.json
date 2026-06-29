@@ -1,0 +1,225 @@
+{
+  "products": [
+    {
+      "id": "prod_1",
+      "slug": "meridian-sofa",
+      "name": "The Meridian",
+      "collection": "Meridian Collection",
+      "tagline": "Bespoke seating, designed to order.",
+      "description": "The Meridian is Novelle's signature three-seat sofa — a study in considered proportion and material honesty. Available in five curated fabric options with three solid wood leg finishes.",
+      "startingPrice": 12400,
+      "currency": "GBP",
+      "dimensions": {
+        "widthMin": 180,
+        "widthMax": 320,
+        "widthDefault": 248,
+        "depthCm": 102,
+        "heightCm": 71
+      },
+      "materials": {
+        "cushioning": "Feather-down cushioning",
+        "upholstery": "Italian linen upholstery",
+        "legs": "Solid American walnut legs"
+      },
+      "fabrics": [
+        {
+          "id": "ivory-linen",
+          "name": "Ivory Linen",
+          "colorHex": "#D9CFC0",
+          "textureUrl": "",
+          "isDefault": true
+        },
+        {
+          "id": "cloud-grey",
+          "name": "Cloud Grey",
+          "colorHex": "#B4B2AD",
+          "textureUrl": "",
+          "isDefault": false
+        },
+        {
+          "id": "moss-linen",
+          "name": "Moss Linen",
+          "colorHex": "#4A4F3C",
+          "textureUrl": "",
+          "isDefault": false
+        },
+        {
+          "id": "charcoal-boucle",
+          "name": "Charcoal Boucle",
+          "colorHex": "#3A3835",
+          "textureUrl": "",
+          "isDefault": false
+        },
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "colorHex": "#8B5E4A",
+          "textureUrl": "",
+          "isDefault": false
+        }
+      ],
+      "woodFinishes": [
+        {
+          "id": "natural-oak",
+          "name": "Natural Oak",
+          "colorHex": "#C4A882",
+          "isDefault": true
+        },
+        {
+          "id": "smoked-oak",
+          "name": "Smoked Oak",
+          "colorHex": "#8A7563",
+          "isDefault": false
+        },
+        {
+          "id": "american-walnut",
+          "name": "American Walnut",
+          "colorHex": "#7A5C3D",
+          "isDefault": false
+        }
+      ],
+      "modelUrl": "",
+      "images": [],
+      "isActive": true,
+      "sortOrder": 1
+    }
+  ],
+  "configurations": [
+    {
+      "productId": "prod_1",
+      "productSlug": "meridian-sofa",
+      "fabric": {
+        "id": "ivory-linen",
+        "name": "Ivory Linen",
+        "colorHex": "#D9CFC0"
+      },
+      "woodFinish": {
+        "id": "smoked-oak",
+        "name": "Smoked Oak",
+        "colorHex": "#8A7563"
+      },
+      "widthCm": 194,
+      "source": "web",
+      "id": "oi7WqNrbEqEc",
+      "configId": "TgTywhx4hV",
+      "viewCount": 0,
+      "createdAt": "2026-06-29T12:37:02.422Z",
+      "updatedAt": "2026-06-29T12:37:02.422Z"
+    }
+  ],
+  "collaborationSessions": [],
+  "showroomScans": [
+    {
+      "id": "1fhQGV8c9Pfg",
+      "qrToken": "ZwvHW0YQwf9e",
+      "configurationId": "TgTywhx4hV",
+      "showroomId": "london-marylebone",
+      "productSlug": "meridian-sofa",
+      "scanCount": 0,
+      "scans": [],
+      "expiresAt": "2026-07-29T12:37:08.149Z",
+      "createdAt": "2026-06-29T12:37:08.149Z",
+      "updatedAt": "2026-06-29T12:37:08.149Z"
+    },
+    {
+      "id": "RuRCTh8z5Alz",
+      "qrToken": "HRsQENtYdkMh",
+      "configurationId": "TgTywhx4hV",
+      "showroomId": "london-marylebone",
+      "productSlug": "meridian-sofa",
+      "scanCount": 0,
+      "scans": [],
+      "expiresAt": "2026-07-29T12:37:08.203Z",
+      "createdAt": "2026-06-29T12:37:08.203Z",
+      "updatedAt": "2026-06-29T12:37:08.203Z"
+    }
+  ],
+  "architectSessions": [
+    {
+      "id": "JM8LsFt5ZePp",
+      "sessionId": "jJ5yRZ3MUY",
+      "architectName": "Studio Hans",
+      "architectEmail": "hans@studiohans.com",
+      "clientName": "Novelle Marylebone Client",
+      "clientEmail": "marylebone@client.com",
+      "productId": "prod_1",
+      "productSlug": "meridian-sofa",
+      "currentConfig": {
+        "fabricId": "ivory-linen",
+        "fabricName": "Ivory Linen",
+        "fabricColorHex": "#D9CFC0",
+        "woodFinishId": "natural-oak",
+        "woodFinishName": "Natural Oak",
+        "woodFinishColorHex": "#C4A882",
+        "widthCm": 248
+      },
+      "configHistory": [
+        {
+          "config": {
+            "fabricId": "ivory-linen",
+            "fabricName": "Ivory Linen",
+            "fabricColorHex": "#D9CFC0",
+            "woodFinishId": "natural-oak",
+            "woodFinishName": "Natural Oak",
+            "woodFinishColorHex": "#C4A882",
+            "widthCm": 248
+          },
+          "changedAt": "2026-06-29T12:37:12.080Z",
+          "changedBy": "architect"
+        }
+      ],
+      "status": "active",
+      "createdAt": "2026-06-29T12:37:12.080Z",
+      "updatedAt": "2026-06-29T12:37:12.080Z"
+    },
+    {
+      "id": "hTYHY59nz95x",
+      "sessionId": "i8X6IAUBGL",
+      "architectName": "Studio Hans",
+      "architectEmail": "hans@studiohans.com",
+      "clientName": "Novelle Marylebone Client",
+      "clientEmail": "marylebone@client.com",
+      "productId": "prod_1",
+      "productSlug": "meridian-sofa",
+      "currentConfig": {
+        "fabricId": "ivory-linen",
+        "fabricName": "Ivory Linen",
+        "fabricColorHex": "#D9CFC0",
+        "woodFinishId": "natural-oak",
+        "woodFinishName": "Natural Oak",
+        "woodFinishColorHex": "#C4A882",
+        "widthCm": 248
+      },
+      "configHistory": [
+        {
+          "config": {
+            "fabricId": "ivory-linen",
+            "fabricName": "Ivory Linen",
+            "fabricColorHex": "#D9CFC0",
+            "woodFinishId": "natural-oak",
+            "woodFinishName": "Natural Oak",
+            "woodFinishColorHex": "#C4A882",
+            "widthCm": 248
+          },
+          "changedAt": "2026-06-29T12:37:12.114Z",
+          "changedBy": "architect"
+        }
+      ],
+      "status": "active",
+      "createdAt": "2026-06-29T12:37:12.114Z",
+      "updatedAt": "2026-06-29T12:37:12.114Z"
+    }
+  ],
+  "inquiries": [],
+  "adminUser": {
+    "email": "admin@novelle.com",
+    "passwordPlain": "password123"
+  },
+  "adminSettings": {
+    "arBgUrl": "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&q=80&w=1200",
+    "cushionCount": 3,
+    "legThickness": 0.06,
+    "legHeight": 0.24,
+    "modelScale": 1
+  }
+}

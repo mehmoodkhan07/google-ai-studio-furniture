@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800;900&family=JetBrains+Mono:ital,wght@0,300;0,400;1,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  --font-serif-garamond: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* ─── Bold Typography & High-Contrast Color Tokens ──────────────── */
+:root {
+  --c-void:         #1a1a1a;
+  --c-ink:          #1a1a1a;
+  --c-charcoal:     #242424;
+  --c-smoke:        #4a4a4a;
+  --c-stone:        #787878;
+  --c-ash:          #a3a3a3;
+  --c-linen:        #e5e5e5;
+  --c-cream:        #f5f5f4;
+  --c-parchment:    #fafaf9;
+  --c-white:        #ffffff;
+
+  --c-oak:          #ea580c; /* High contrast orange for accents */
+  --c-walnut:       #c2410c;
+  --c-bone:         #d6d3d1;
+  --c-velvet:       #1e1b4b;
+  --c-moss:         #14532d;
+  --c-terracotta:   #9a3412;
+
+  --c-focus:        rgba(234, 88, 12, 0.4);
+  --overlay-light:  rgba(250, 250, 249, 0.9);
+  --overlay-dark:   rgba(26, 26, 26, 0.85);
+}
+
+body {
+  background-color: var(--c-parchment);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: var(--c-parchment);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--c-ash);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--c-stone);
+}
+
+/* Range input overrides */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  background: var(--c-ash);
+  height: 1px;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: var(--c-ink);
+  border-radius: 50%;
+  height: 12px;
+  width: 12px;
+  margin-top: -5px;
+  transition: transform 0.1s ease;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+/* Animation utilities */
+.luxe-transition {
+  transition: all 0.6s cubic-bezier(0.25, 0.1, 0.0, 1.0);
+}
+
+.reveal-transition {
+  transition: all 0.6s cubic-bezier(0.0, 0.0, 0.2, 1.0);
+}
+

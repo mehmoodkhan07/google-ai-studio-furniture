@@ -1,0 +1,8 @@
+{
+  "name": "Novelle Home Couture",
+  "description": "Luxury bespoke furniture co-creation experience featuring inline 3D previews, simulated AR mapping, real-time collaboration threads, and architectural specification boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
